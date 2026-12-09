@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-dpkg-gencontrol"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "dpkg-gencontrol-compatible binary control file generator"
+upstream = []
+
+[contract]
+provides = ["dpkg-gencontrol", "sigmaos-dpkg-gencontrol"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields"
