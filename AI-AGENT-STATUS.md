@@ -10,9 +10,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** dpkg-gencontrol-compatible binary control file generator
 - **Implementation:** Rust crate — 2 source file(s), ~1635 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** Implement real dpkg-gencontrol (2026-12-09)
-- **Working tree:** 2 uncommitted change(s)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Working tree:** clean
 
 ## Connection status
 
