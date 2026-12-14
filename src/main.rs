@@ -4,9 +4,7 @@ use sigmaos_dpkg_gencontrol::{generate, update_files_list, GenOptions};
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-fn usage() -> ! {
-    eprintln!(
-        "Usage: dpkg-gencontrol [<option>…]\n\
+const USAGE: &str = "Usage: dpkg-gencontrol [<option>…]\n\
          \n\
          Options:\n\
          \x20 -p<package>              print control file for package\n\
@@ -21,9 +19,16 @@ fn usage() -> ! {
          \x20 -V<name>=<value>         set a substitution variable (mark used)\n\
          \x20 -T<substvars-file>       read variables here, not debian/substvars\n\
          \x20 -?, --help               show this help message\n\
-         \x20     --version            show the version"
-    );
+         \x20     --version            show the version";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -36,7 +41,7 @@ fn main() -> ExitCode {
     while i < args.len() {
         let a = &args[i];
         if a == "--help" || a == "-?" {
-            usage();
+            help();
         } else if a == "--version" {
             println!("dpkg-gencontrol (SigmaOS) 1.22");
             return ExitCode::SUCCESS;
