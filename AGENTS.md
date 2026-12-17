@@ -30,3 +30,7 @@ cargo fmt --check
   canonical CTRL_DEB field ordering, `debian/files` update.
 - Differential-verified byte-identical against real dpkg-gencontrol
   1.22.6 (dpkg-dev) on multi-package fixtures.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dpkg-gencontrol-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
