@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dpkg-gencontrol-maintenance
-description: Maintain SigmaOS-dpkg-gencontrol (system): dpkg-gencontrol-compatible binary control file generator
+description: "Maintain SigmaOS-dpkg-gencontrol (system): dpkg-gencontrol-compatible binary control file generator"
 ---
 
 # SigmaOS-dpkg-gencontrol Maintenance & Parity Skill
