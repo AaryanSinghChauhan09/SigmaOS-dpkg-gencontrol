@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~1852 LOC + 3 shell script(s), ~139 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields with verified parity state (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): record differential-verification status on Home page (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** dpkg-gencontrol, sigmaos-dpkg-gencontrol
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields
+- **Test evidence:** cargo test; tests/build-deb.sh PASS
+- Declared next milestone: KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
