@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-dpkg-gencontrol` code, tests, manifes
 | **Category** | Package Management |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "dpkg-gencontrol", "sigmaos-dpkg-gencontrol" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Faithful port of dpkg-gencontrol 1.22.x
+- **Maturity:** Production-ready for supported option surface
+- **Test Evidence:** 6 cargo tests + differential-verified byte-identical vs real dpkg-gencontrol
+- **Next Milestone:** Track upstream dpkg changes; extend coverage if new options land
+- **CI Workflows:** .github/workflows/ci.yml
+- **Git State:** `main` @ 5782305 clean, pushed
 
 ## 3. Rules & Guidelines
 
