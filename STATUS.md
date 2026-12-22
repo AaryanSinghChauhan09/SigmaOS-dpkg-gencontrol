@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dpkg-gencontrol  sigmaos-dpkg-gencontrol
+- Provides:  `dpkg-gencontrol`, `sigmaos-dpkg-gencontrol`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
