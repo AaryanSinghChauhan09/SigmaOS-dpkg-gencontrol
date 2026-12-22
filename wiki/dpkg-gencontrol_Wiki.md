@@ -6,7 +6,7 @@ dpkg-gencontrol-compatible binary control file generator
 
 SigmaOS-dpkg-gencontrol is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `dpkg-gencontrol` `sigmaos-dpkg-gencontrol`
+**Provides:** `dpkg-gencontrol`, `sigmaos-dpkg-gencontrol`
 
 **Depends on:** (none)
 
