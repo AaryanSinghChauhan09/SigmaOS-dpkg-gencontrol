@@ -3,6 +3,7 @@ name = "sigmaos-dpkg-gencontrol"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol"
 description = "dpkg-gencontrol-compatible binary control file generator"
 
 [lib]
