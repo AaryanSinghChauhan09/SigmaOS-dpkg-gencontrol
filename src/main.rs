@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! dpkg-gencontrol CLI — SigmaOS implementation.
 
 use sigmaos_dpkg_gencontrol::{generate, update_files_list, GenOptions};
