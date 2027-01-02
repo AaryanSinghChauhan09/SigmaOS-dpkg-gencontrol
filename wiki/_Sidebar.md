@@ -1,6 +1,7 @@
 ## SigmaOS-dpkg-gencontrol
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dpkg-gencontrol — Development Plan
 - [dpkg-gencontrol_Wiki](dpkg-gencontrol_Wiki.md) — SigmaOS-dpkg-gencontrol Component Wiki
 
 ## Fleet
