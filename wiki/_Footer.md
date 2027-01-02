@@ -1,0 +1,1 @@
+**SigmaOS-dpkg-gencontrol** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

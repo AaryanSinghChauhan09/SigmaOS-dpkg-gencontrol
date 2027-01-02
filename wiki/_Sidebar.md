@@ -1,6 +1,6 @@
 ## SigmaOS-dpkg-gencontrol
 
-- [Home](Home.md) — SigmaOS-dpkg-gencontrol Wiki
+- [Home](Home.md)
 - [dpkg-gencontrol_Wiki](dpkg-gencontrol_Wiki.md) — SigmaOS-dpkg-gencontrol Component Wiki
 
 ## Fleet

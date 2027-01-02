@@ -1,29 +1,65 @@
-# SigmaOS-dpkg-gencontrol Wiki
+# SigmaOS-dpkg-gencontrol
 
-Welcome to the SigmaOS-dpkg-gencontrol documentation.
+dpkg-gencontrol-compatible binary control file generator
 
-dpkg-gencontrol-compatible binary control file generator.
+**Status:** Implemented · stability `beta` · rust · GPL-3.0-or-later
 
-## Pages
+## Component Contract
 
-- [dpkg-gencontrol_Wiki](dpkg-gencontrol_Wiki.md)
+- **Provides:** `dpkg-gencontrol`, `sigmaos-dpkg-gencontrol`
+- **Depends on:** none declared
+- **Test evidence:** `cargo test; tests/build-deb.sh PASS`
+- **Next milestone:** KnownFacts dep simplification, build profiles (DEB_BUILD_PROFILES), get_control custom fields
 
-## Quick links
+## Overview
 
-- [README](../README.md) — quick-start and usage
-- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
-- [STATUS.md](../STATUS.md) — component status and agent notes
+> `dpkg-gencontrol`-compatible binary control file generator
 
-## Debian-track readiness
+Generates `DEBIAN/control` files for binary packages from a source
+package's `debian/control` + `debian/*.install`/`*.dirs`/`*.docs` metadata —
+expanding `${source:Package}`-style substitutions and applying the package
+stanzas that apply to the target architecture.
 
-Ships as a `sigmaos-*` `.deb` in the `trixie-sigmaos` apt overlay
-(`scripts/build-deb.sh`, `deb-lintian` CI gate). Open release gates —
-signed publish via `SigmaOS-pkgs-deb`, HTTPS hosting via
-`SIGMAOS_DEB_REPO_URL`, installed-system `apt install` +
-piuparts/autopkgtest verification — are tracked in `STATUS.md`
-"Debian-track readiness". Fleet release checklist: SigmaOS-meta
-`STATUS.md` "Debian-edition readiness".
+## Details
 
-## Verification
+- **Kind:** binary + library (`sigmaos-dpkg-gencontrol`)
+- **Language:** Rust
+- **Maturity:** Implemented — `cargo test`; `tests/build-deb.sh` PASS
+- **License:** GPL-3.0-or-later
 
-Differential-verified byte-identical against real dpkg-gencontrol 1.22.6 (dpkg-dev) on multi-package fixtures.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+tests/build-deb.sh
+```
+
+## Usage
+
+```sh
+sigmaos-dpkg-gencontrol [options]
+```
+
+See `--help` / `--version` for supported flags. Reads `debian/control` by
+default; operates inside an unpacked source tree.
+
+## What's next
+
+KnownFacts dependency simplification, build profiles
+(`DEB_BUILD_PROFILES`), and `get_control` custom fields — see
+`COMPONENT.toml`.
+
+## See Also
+
+- [SigmaOS-dpkg-checkbuilddeps](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps)
+- [SigmaOS-debhelper](https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper)
+
+## Links
+
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
